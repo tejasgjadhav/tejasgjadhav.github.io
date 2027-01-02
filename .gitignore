@@ -41,3 +41,10 @@ CLAUDE.md
 HANDOFF.md
 HANDOFF-*.md
 seo-*.md
+
+# Private notes, client data, keys and database exports. This repo is public.
+memory/
+obsidian-memory/
+globalaar-ops/
+.cloud_export/
+.env
